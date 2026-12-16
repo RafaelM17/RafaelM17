@@ -52,7 +52,7 @@ Sou formado em Análise e Desenvolvimento de Sistemas e tenho interesse em desen
 
 ---
 
-## 🚀 Projetos em destaque
+## 🚀 Projeto em destaque
 
 ### Portal do Colaborador
 Sistema web desenvolvido com Laravel para gerenciamento de solicitações e processos internos.
