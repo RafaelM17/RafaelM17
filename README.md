@@ -1,21 +1,14 @@
+ <div align="center">
 
-<div align="center">
+# Rafael Moura 👋
 
-<h1>Rafael Moura 👋</h1>
+### Desenvolvedor de Sistemas | Automação | Python & Dados
 
-<h3>Desenvolvedor | Automação | Desenvolvimento de Sistemas</h3>
+**Transformando processos complexos em soluções inteligentes.**
 
-<p>Transformando ideias e processos em soluções através da tecnologia.</p>
-
-<a href="https://github.com/RafaelM17">
-<img src="https://img.shields.io/badge/GitHub-RafaelM17-181717?style=for-the-badge&logo=github" />
-</a>
-<a href="https://www.linkedin.com/in/rafael-moura-pcd-598b85b7/">
-<img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-<a href="https://www.behance.net/faely">
-<img src="https://img.shields.io/badge/Behance-Portfólio-1769FF?style=for-the-badge&logo=behance" />
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-RafaelM17-181717?style=for-the-badge&logo=github)](https://github.com/RafaelM17)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rafael-moura-pcd-598b85b7/)
+[![Behance](https://img.shields.io/badge/Behance-Portfólio-1769FF?style=for-the-badge&logo=behance)](https://www.behance.net/faely)
 
 </div>
 
@@ -23,42 +16,53 @@
 
 ## 👨‍💻 Sobre mim
 
-- 🎓 Formação em Análise e Desenvolvimento de Sistemas.
-- 🐍 Interesse em Python e automação de processos.
-- ⚙️ Desenvolvimento de ferramentas para otimização de tarefas.
-- 💻 Experiência com desenvolvimento web e APIs.
-- 🚀 Sempre aprendendo e desenvolvendo novos projetos.
+Sou formado em Análise e Desenvolvimento de Sistemas e tenho interesse em desenvolver soluções tecnológicas que simplificam tarefas e melhoram processos.
+
+- 🐍 **Python:** automação, processamento e análise de dados.
+- ⚙️ **Automação:** criação de ferramentas e otimização de processos.
+- 🔌 **APIs:** integração de sistemas e serviços.
+- 💻 **Desenvolvimento:** aplicações web e sistemas internos.
+- 🗄️ **Dados:** manipulação de arquivos, planilhas e bancos de dados.
 
 ## 🛠️ Tecnologias
 
 <div align="center">
 
-### Linguagens
-<img height="48" src="https://skillicons.dev/icons?i=python,js,php" />
+### 🐍 Python, Automação e Dados
 
-### Desenvolvimento Web
-<img height="48" src="https://skillicons.dev/icons?i=html,css,react,laravel" />
+<img height="50" src="https://skillicons.dev/icons?i=python" />
 
-### Banco de Dados e Ferramentas
-<img height="48" src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+
+### 🌐 Desenvolvimento Web
+
+<img height="48" src="https://skillicons.dev/icons?i=html,css,javascript,react,php,laravel" />
+
+### 🗄️ Banco de Dados
+
+<img height="48" src="https://skillicons.dev/icons?i=mysql,sqlite" />
+
+### 🔧 Ferramentas
+
+<img height="48" src="https://skillicons.dev/icons?i=git,github,vscode" />
 
 </div>
 
 ---
 
-## 🚀 Projeto em destaque
+## 🚀 Projetos em destaque
 
-<div align="center">
+### Portal do Colaborador
+Sistema web desenvolvido com Laravel para gerenciamento de solicitações e processos internos.
 
-<a href="https://github.com/RafaelM17/portal-colaborador-laravel">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=RafaelM17&repo=portal-colaborador-laravel&theme=tokyonight&hide_border=true" />
-</a>
+[![Portal do Colaborador](https://img.shields.io/badge/Ver%20projeto-181717?style=for-the-badge&logo=github)](https://github.com/RafaelM17/portal-colaborador-laravel)
 
-**Portal do Colaborador**
+### Document Workflow Assistant
+Aplicação voltada à conferência e ao processamento de documentos, utilizando Python.
 
-Sistema web para gerenciamento de solicitações internas, com módulos de férias, materiais, crachás e laboratório.
-
-</div>
+[![Document Workflow Assistant](https://img.shields.io/badge/Ver%20projeto-181717?style=for-the-badge&logo=github)](https://github.com/RafaelM17/document-workflow-assistant)
 
 ---
 
@@ -74,8 +78,8 @@ Sistema web para gerenciamento de solicitações internas, com módulos de féri
 
 <div align="center">
 
-🐕 Dog lover &nbsp; • &nbsp; ⚽ Futebol &nbsp; • &nbsp; 💻 Tecnologia
+**Construindo soluções. Automatizando processos. Evoluindo com tecnologia.**
 
-**Construindo, aprendendo e evoluindo.**
+🐕 Dog lover &nbsp; • &nbsp; ⚽ Futebol &nbsp; • &nbsp; 💻 Tecnologia
 
 </div>
