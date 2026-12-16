@@ -59,12 +59,7 @@ Sistema web desenvolvido com Laravel para gerenciamento de solicitações e proc
 
 [![Portal do Colaborador](https://img.shields.io/badge/Ver%20projeto-181717?style=for-the-badge&logo=github)](https://github.com/RafaelM17/portal-colaborador-laravel)
 
-### Document Workflow Assistant
-Aplicação voltada à conferência e ao processamento de documentos, utilizando Python.
 
-[![Document Workflow Assistant](https://img.shields.io/badge/Ver%20projeto-181717?style=for-the-badge&logo=github)](https://github.com/RafaelM17/document-workflow-assistant)
-
----
 
 ## 📊 Linguagens mais utilizadas
 
